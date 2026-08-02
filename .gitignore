@@ -1,0 +1,6 @@
+config.py
+temp/
+__pycache__/
+*.pyc
+scores.json
+.cache/
